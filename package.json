@@ -1,0 +1,22 @@
+{
+  "name": "lynxjs-elm",
+  "version": "0.1.0",
+  "description": "Elm library for building LynxJS native apps",
+  "type": "module",
+  "exports": {
+    "./runtime": "./runtime/index.mjs",
+    "./runtime/dom-shim": "./runtime/dom-shim.mjs"
+  },
+  "files": [
+    "src/",
+    "runtime/",
+    "elm.json"
+  ],
+  "keywords": [
+    "elm",
+    "lynxjs",
+    "cross-platform",
+    "native"
+  ],
+  "license": "MIT"
+}
